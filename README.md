@@ -26,4 +26,4 @@ The goal of this project is to build a good-looking landing page and practice po
 - `justify-content` and `align-items` to control layout along each axis.
 - `flex-direction` and `gap` to organise sections.
 - `margin`, `padding`, and `border` to shape sections.
-- Class, ID, and descendant selectors to target elements precisely
+- Class, ID, and descendant selectors to target elements precisely.
