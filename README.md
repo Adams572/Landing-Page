@@ -21,7 +21,7 @@ The goal of this project is to build a good-looking landing page and practice po
 - HTML5
 - CSS3 (Flexbox)
 
-## What I learned
+## Learned skills I will be using
 
 - How `justify-content` and `align-items` control layout along each axis.
 - How to use `flex-direction` and `gap` to organise sections.
