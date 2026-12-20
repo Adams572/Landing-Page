@@ -2,7 +2,7 @@
 
 A landing page built with HTML and CSS, using Flexbox for layout. This is my first complete landing page project from [The Odin Project](https://www.theodinproject.com/) curriculum.
 
-🔗 **[View the live site](https://your-username.github.io/landing-page/)**
+**Status:** In progress. Currently building the layout with Flexbox.
 
 ![Landing page screenshot](img.png)
 
@@ -16,12 +16,14 @@ The goal of this project is to build a good-looking landing page and practice po
 - Positioning and aligning boxes with Flexbox.
 - Structuring a full page with semantic HTML.
 
-## Built with
+## Tech Used
 
 - HTML5
 - CSS3 (Flexbox)
 
-## Learned skills I will be using
+## Skills I will be using
 
-- How `justify-content` and `align-items` control layout along each axis.
-- How to use `flex-direction` and `gap` to organise sections.
+- `justify-content` and `align-items` to control layout along each axis.
+- `flex-direction` and `gap` to organise sections.
+- `margin`, `padding`, and `border` to shape sections.
+- Class, ID, and descendant selectors to target elements precisely
