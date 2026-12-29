@@ -57,7 +57,7 @@ a,
 .btn {
     background-color: #3882F6;
     color: #E5E7EB;
-    padding: 10px 20px 10px 20px;
+    padding: 10px 25px 10px 25px;
     width: 100px;
     border-radius: 10px;
     border-style: hidden;
@@ -66,4 +66,103 @@ a,
     display: flex;
     flex-direction: column;
     width: 25%;
+}
+
+/* Section-two styling */
+.section-two {
+    display: flex;
+    flex-direction: column;
+    padding-left: 15%;
+    padding-right: 15%;
+    gap: 5%;
+}
+
+.info {
+    Font-size: 36px;
+    Color: #1F2937;
+    font-Weight: 900px;
+    display:flex;
+    justify-content: center;
+}
+.box {
+    height: 200px;
+    width: 200px;
+    border: 5px solid rgb(51, 89, 172);
+    border-radius: 20px;
+}
+.boxes {
+    display: flex;
+    gap: 5%;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+.box-container {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+}
+
+/*section-three styling*/
+.section-three {
+    display: flex;
+    flex-direction: column;
+    padding-left: 15%;
+    padding-right: 15%;
+    background-color: #E5E7EB;
+    Color: #1F2937;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-size: 36px;
+}
+blockquote {
+    font-style: italic;
+}
+.cite {
+    display: flex;
+    justify-content: flex-end;
+    font-weight: 900;
+}
+
+/*section-four styling*/
+.section-four {
+    display: flex;
+    flex-direction: column;
+    padding-left: 15%;
+    padding-right: 15%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.blue {
+    display: flex;
+    flex-direction: column;
+    background-color: #3882F6;
+    padding: 6% 10% 6% 10%;
+    color: #F9FAF8;
+    border-radius: 10px;
+}
+.blue p {
+    font-weight: 900;
+    margin: 0;
+}
+.action {
+    display: flex;
+    justify-content: space-between;
+    align-items:first baseline;
+    margin:0;
+}
+.botn {
+    background-color: #3882F6;
+    color: #E5E7EB;
+    padding: 10px 25px 10px 25px;
+    width: 100px;
+    border-radius: 10px;
+    border: 2px solid #ffffff;
+}
+/*footer styling*/
+footer {
+    background-color: #1F2937;
+    padding: 30px 0 30px 0;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: center;
 }
