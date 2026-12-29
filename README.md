@@ -4,7 +4,7 @@ A landing page built with HTML and CSS, using Flexbox for layout. This is my fir
 
 🔗 **[View the live site](https://adams572.github.io/Landing-Page/)**
 
-![Landing page screenshot](screenshot.png)
+![Landing page screenshot](img.png)
 
 ## About
 
