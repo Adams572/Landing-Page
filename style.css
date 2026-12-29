@@ -16,6 +16,7 @@ body{
     Font-size: 24px;
     Color: #F9FAF8;
     margin:0;
+    font-weight: 600;
 }
 .header {
     padding-top: 10px;
@@ -34,7 +35,7 @@ a,
 }
 .links {
     display: flex;
-    gap: 15px;
+    gap: 20px;
 }
 .main-text {
     Font-size: 48px;
